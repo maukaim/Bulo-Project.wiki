@@ -1,11 +1,9 @@
 # Get Started as a Bulo Developer!
 
 This is where your journey with Bulo as a Developer starts.  
-Before telling you about the Best practices...  
-...the current features in development...  
-...and how to efficiently join the team...   
+
 <br/>
-please let me show you how to install and run Bulo on your machine.
+Let's see how to install and run the Bulo Project on your local machine.
 
 ## 1. Start the Backend (Standalone). 
 
