@@ -14,10 +14,10 @@ As of June 2023, Bulo server can run in Standalone or in Microservices. As we ai
 ### A. Prerequisites  
 
 - **Java 17 (LTS) is required to run the project. Please install Java on your machine (Download Java 17.0.2 from [OpenJDK](https://jdk.java.net/archive/) or any other Java 17 versions from other sources)**  
-- We build the project with Maven (version 3.8.x or higher). 
+- **Maven (version 3.8.x or higher)** is required to build the project and manage the dependencies. [Download](https://maven.apache.org/download.cgi) and then [Install](https://maven.apache.org/install.html) or follow a tutorial online specific for your OS if it is your first time.
 
 ### B. Clone the repository
-On your machine, open the terminal at a convenient location and clone the project like this:  
+On your machine, open the terminal at a convenient location and clone the project like this (ssh):  
 
 ```shell
 git clone git@github.com:maukaim/Bulo-Project.git
@@ -50,4 +50,37 @@ For Microservices, there is more specificities around services dependencies and 
 
 ## 2. Start the Frontend. 
 
-_Coming soon..._
+### A. Prerequisites  
+
+- You need to install Flutter on your machine. Currently, the project is built using Flutter 3.10 and Dart 3.0.1.  
+Please follow the [Official Getting Started tutorial](https://docs.flutter.dev/get-started/install). Run `flutter doctor` at the end to see if everything is OK._(Windows users, you can't have X-Code, it's expected)._
+- You need either Visual Studio Code or a Jetbrain IDE like Android Studio or IntelliJ to work on Flutter apps. Please follow the instructions for either [VSC's Flutter extension](https://docs.flutter.dev/tools/vs-code) or [Jetbrain's Flutter plugin](https://docs.flutter.dev/tools/android-studio).  
+
+### B. Clone the repository
+**If not done in the Backend setup section**  
+On your machine, open the terminal at a convenient location and clone the project like this (ssh):  
+
+```shell
+git clone git@github.com:maukaim/Bulo-Project.git
+```  
+
+### C. Get the dependencies. 
+In your terminal, go in the `front-end` folder and run the following command to download the project's dependencies:
+```shell
+flutter pub get
+```
+
+### D. Run the UI app locally.   
+You should now be ready to run the app locally. You may use your IDE for that, but you can also use the command (still in `front-end` folder):
+```shell
+flutter run
+``` 
+You will be prompted with the different available options to run the app (If you are on Windows, it will propose Windows Desktop App and Chrome by default).  
+
+### E. You may need to run a Backend server locally. 
+
+Now that your app is running, you may want to test the different functionalities. Unfortunately, the UI itself is not enough.  
+
+There is 2 options:
+- For MacOS developers, you can run the UI with an embedded backend server. See the specific instructions. 
+- For other developers, you have to run a separated Backend server by following the **Start the Backend** section of this page.
