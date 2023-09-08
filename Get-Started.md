@@ -66,7 +66,7 @@ In your terminal, go in the `front-end` folder and run the following command to 
 flutter pub get
 ```
 
-### D. Run the UI app locally.   
+### D. Run the UI app locally    
 You should now be ready to run the app locally. You may use your IDE for that, but you can also use the command (still in `front-end` folder):
 ```shell
 flutter run
@@ -82,7 +82,7 @@ There is 2 options:
 - For other developers, you have to run a separated Backend server by following the **Start the Backend** section of this page.
 
 
-## 3. Run the project locally. 
+## 3. Run the full project
 
 *The backend app (standalone mode)* could be launched in your IDE from the class `BuloStandaloneApplication`.  
 If you prefer to use the command lines, you can do:
