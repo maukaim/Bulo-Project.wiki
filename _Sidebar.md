@@ -1,5 +1,5 @@
 # 1. Test
-<details open>
+<Try something different open>
 - Pourquoi pas
 - [ ] mouais
 </details>
