@@ -1,11 +1,9 @@
 # Get Started as a Bulo Developer!
 
 This is where your journey with Bulo as a Developer starts.  
-
-<br/>
 Let's see how to install and run the Bulo Project on your local machine.
 
-## 1. Start the Backend (Standalone). 
+## 1. Start with the Backend (Standalone). 
 
 As of June 2023, Bulo server can run in Standalone or in Microservices. As we aim for a quick start, we will focus here on how to start Standalone mode.
 
@@ -46,7 +44,7 @@ Here you are ! The Standalone app should be running locally. You can double chec
 For Microservices, there is more specificities around services dependencies and Kafka setup. _Tutorial coming soon..._  
 
 
-## 2. Start the Frontend. 
+## 2. Start with the Frontend. 
 
 ### A. Prerequisites  
 
@@ -82,3 +80,23 @@ Now that your app is running, you may want to test the different functionalities
 There is 2 options:
 - For MacOS developers, you can run the UI with an embedded backend server. See the specific instructions. 
 - For other developers, you have to run a separated Backend server by following the **Start the Backend** section of this page.
+
+
+## 3. Run the project locally. 
+
+*The backend app (standalone mode)* could be launched in your IDE from the class `BuloStandaloneApplication`.  
+If you prefer to use the command lines, you can do:
+```shell
+# from backend folder
+mvn clean package
+# from standalone-app folder
+java -jar target/application-standalone-1.0.0-SNAPSHOT.jar
+```
+
+*The frontend app* could be launched in your IDE using the Flutter plugin features. The entry point is the file `main.dart`.  
+If you prefer to use the command lines, you can do:
+```shell
+# from frontend folder
+flutter run
+# Then you are prompted to choose your device. Prefer the Desktop version, Web is not officially supported for now.
+
