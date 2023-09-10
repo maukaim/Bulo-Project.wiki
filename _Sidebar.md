@@ -1,10 +1,15 @@
+<h2>Bulo Project</h2>
 
-<details open>
-<summary><h3>Bulo Project</h3></summary>
+[Get Started with Bulo!](https://github.com/maukaim/Bulo-Project/wiki/Get-Started)
 
-[Get Started !](https://github.com/maukaim/Bulo-Project/wiki/Get-Started)
-<h4>Back End</h4>
 
-<h4>Front End</h4>
-[Event Channel](https://github.com/maukaim/Bulo-Project/wiki/Event-Channels)  
-</details>
+<h3> Back End </h3>
+
+
+
+<h3> Front End </h3>  
+
+
+* [Event Channel example](https://github.com/maukaim/Bulo-Project/wiki/Event-Channels)  
+
+
