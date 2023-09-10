@@ -16,5 +16,8 @@ ___________________________
 
 * [Event Channel example](https://github.com/maukaim/Bulo-Project/wiki/Event-Channels)  
 
+* [Icons in Bulo UI](https://github.com/maukaim/Bulo-Project/wiki/Icons-in-Bulo)  
+
+
 
 
