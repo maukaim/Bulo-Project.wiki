@@ -2,7 +2,7 @@
 
 The EventChannels are very useful when it comes to communicate with native features. In this wikipage I will show you the current practice to use them in Bulo, with Platform specific examples.  
 
-### Consume EventChannels on the Dart side  
+## Consume EventChannels on the Dart side  
 
 In Dart the consumption is done  first by creating an EventChannel object with the uniq channel id:
 ```dart
@@ -44,9 +44,9 @@ Widget build(BuildContext context, WidgetRef ref) {
 }
 ```  
 
-### Produce on the EventChannels in the platform specific codebase. 
+## Produce on the EventChannels in the platform specific codebase. 
 
-#### MacOS - Swift. 
+### MacOS - Swift. 
 
 In MacOS platform, you use `FlutterStreamHandler` class to handle the EventChannel. You may either make the class **inherit** from it or you can do an `extension` of your class. With inheritance on AppDelegate :  
 
@@ -81,7 +81,7 @@ class AppDelegate: FlutterStreamHandler {
 }
 ```  
 
-#### Windows - cpp?? 
-//TODO-ANTOINE 
+### Windows - cpp?? 
+// TODO-ANTOINE 
 
 
